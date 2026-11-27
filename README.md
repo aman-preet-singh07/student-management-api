@@ -1,4 +1,4 @@
-# 02 Student Management Api
+# Student Management Api
 
 Student records API with course enrolments, attendance records and marks.
 
